@@ -1,0 +1,16 @@
+session_id,date,subject,topic,duration_minutes,activity_type,completed
+SS-2001,2026-11-27,Physics,Laws of Motion,50,Concept Review,True
+SS-2002,2026-11-28,Mathematics,Quadratic Equations,60,Practice Problems,True
+SS-2003,2026-11-29,Chemistry,Chemical Bonding,45,Concept Review,True
+SS-2004,2026-11-30,Biology,Human Physiology,40,Active Recall,True
+SS-2005,2026-12-01,Physics,Electricity & Circuits,45,Practice Problems,True
+SS-2006,2026-12-02,English,Grammar & Syntax,35,Active Recall,True
+SS-2007,2026-12-03,Mathematics,Trigonometry,60,Practice Problems,True
+SS-2008,2026-12-04,Chemistry,Organic Chemistry Basics,50,Concept Review,True
+SS-2009,2026-12-05,Biology,Genetics & Heredity,45,Concept Review,True
+SS-2010,2026-12-06,Mathematics,Trigonometry,55,Practice Problems,True
+SS-2011,2026-12-07,Physics,Optics & Light,45,Concept Review,True
+SS-2012,2026-12-08,Chemistry,"Acids, Bases & Salts",40,Active Recall,True
+SS-2013,2026-12-09,Biology,Plant Photosynthesis,45,Active Recall,True
+SS-2014,2026-12-10,Physics,Electricity & Circuits,45,Practice Problems,True
+SS-2015,2026-12-10,Mathematics,Probability & Statistics,40,Concept Review,True
